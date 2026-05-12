@@ -1,0 +1,9 @@
+2026-05-12 15:50:11 [main] INFO  c.c.DSLTranslatorApplication - Starting DSLTranslatorApplication using Java 21.0.2 with PID 8356 (C:\Users\User\Downloads\karen_fyp_final submission\karen_fyp_final\smart-contract-automation\backend\target\classes started by User in C:\Users\User\Downloads\karen_fyp_final submission\karen_fyp_final\smart-contract-automation\backend)
+2026-05-12 15:50:11 [main] INFO  c.c.DSLTranslatorApplication - No active profile set, falling back to 1 default profile: "default"
+2026-05-12 15:50:12 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8001 (http)
+2026-05-12 15:50:12 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-05-12 15:50:12 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-05-12 15:50:12 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-05-12 15:50:12 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 947 ms
+2026-05-12 15:50:13 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8001 (http) with context path ''
+2026-05-12 15:50:13 [main] INFO  c.c.DSLTranslatorApplication - Started DSLTranslatorApplication in 2.01 seconds (process running for 2.369)

@@ -1,0 +1,59 @@
+server:
+  port: 8001
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: dsl-translator
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+
+# Logging configuration
+logging:
+  level:
+    com.contractautomation: INFO
+    org.springframework: INFO
+    org.antlr: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/dsl-translator.log
+
+# Management endpoints
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+# Application specific configuration
+app:
+  cors:
+    allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:3000}
+  fetch:
+    allowed-hosts: ${APP_FETCH_ALLOWED_HOSTS:sec.gov,data.sec.gov}
+    max-bytes: ${APP_FETCH_MAX_BYTES:2000000}
+    timeout-seconds: ${APP_FETCH_TIMEOUT_SECONDS:20}
+    max-redirects: ${APP_FETCH_MAX_REDIRECTS:5}
+    user-agent: ${APP_FETCH_USER_AGENT:smart-contract-automation/1.0}
+  translation:
+    max-input-size: ${APP_TRANSLATION_MAX_INPUT_SIZE:50000}
+    templates:
+      base-path: /templates/
+      cache-enabled: true
+    parser:
+      timeout-seconds: 30
+      max-recursion-depth: 100
+    generator:
+      solidity-version: "^0.8.19"
+      optimization-enabled: true
+      gas-estimation-enabled: true
